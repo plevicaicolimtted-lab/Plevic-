@@ -1,0 +1,6 @@
+{
+  "name": "PLEVIC AI VIDEO",
+  "description": "Mobile-first AI video-generation studio for Wan 2.2 text-to-video and image-to-video workflows with pluggable GPU providers and cloud storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
